@@ -1,0 +1,130 @@
+/* ==========================================================================
+   STERLING & VANCE — 3-Layer Design Token Spine
+   Product #17 (demo15) | Soft Typography: TeX Gyre Bonum + Tenor Sans
+   Themes: vellum (default) | dusk-linen | chambers-night
+   ========================================================================== */
+
+:root {
+  /* Layer 1: Typography & Rhythm Primitives */
+  --font-display: 'TeX Gyre Bonum', 'Bookman Old Style', 'URW Bookman', Georgia, serif;
+  --font-body: 'Tenor Sans', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.03125rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.48rem;
+  --text-2xl: clamp(1.75rem, 2.7vw, 2.35rem);
+  --text-3xl: clamp(2.25rem, 4.1vw, 3.35rem);
+
+  --leading-tight: 1.2;
+  --leading-snug: 1.38;
+  --leading-body: 1.72;
+
+  /* Spacing Ladder */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.25rem;
+
+  /* Concentric Soft Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-arch: 120px 120px 20px 20px;
+  --radius-pill: 999px;
+
+  /* Motion Curves (Soft Architectural Easing) */
+  --ease-folio: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 220ms;
+  --dur-med: 460ms;
+  --dur-slow: 760ms;
+
+  --container-max: 1180px;
+  --nav-height: 76px;
+}
+
+/* Layer 2: Semantic Theme Tokens — Theme 1: Vellum (Default Light) */
+:root,
+[data-theme="vellum"] {
+  --bg: #F7F4EE;
+  --bg-subtle: #EFEAE0;
+  --surface: #FFFDFA;
+  --surface-tint: #F3EFE7;
+  --fg: #282522;
+  --fg-muted: #5F5A53;
+  --fg-soft: #857E74;
+  --border: rgba(40, 37, 34, 0.11);
+  --border-strong: rgba(40, 37, 34, 0.2);
+  --accent: #3A5A54;
+  --accent-hover: #2E4843;
+  --accent-soft: rgba(58, 90, 84, 0.1);
+  --accent-fg: #FAF8F4;
+  --brass: #A47E4F;
+  --brass-soft: rgba(164, 126, 79, 0.14);
+  --shadow-soft: 0 14px 36px rgba(45, 39, 31, 0.065);
+  --shadow-card: 0 8px 24px rgba(45, 39, 31, 0.05);
+  --veil-bg: #EFEAE0;
+  --nav-bg: rgba(247, 244, 238, 0.9);
+  --bar-partner: #3A5A54;
+  --bar-counsel: #A47E4F;
+  --bar-associate: #8CA29C;
+}
+
+/* Theme 2: Dusk Linen (Warm Oatmeal & Muted Rosewood) */
+[data-theme="dusk-linen"] {
+  --bg: #EFECE6;
+  --bg-subtle: #E5E0D7;
+  --surface: #F9F7F3;
+  --surface-tint: #EAE5DC;
+  --fg: #262320;
+  --fg-muted: #5C554F;
+  --fg-soft: #827A72;
+  --border: rgba(38, 35, 32, 0.12);
+  --border-strong: rgba(38, 35, 32, 0.22);
+  --accent: #6E4B4B;
+  --accent-hover: #583B3B;
+  --accent-soft: rgba(110, 75, 75, 0.11);
+  --accent-fg: #FAF7F4;
+  --brass: #9B7B52;
+  --brass-soft: rgba(155, 123, 82, 0.15);
+  --shadow-soft: 0 14px 36px rgba(46, 36, 32, 0.075);
+  --shadow-card: 0 8px 24px rgba(46, 36, 32, 0.055);
+  --veil-bg: #E5E0D7;
+  --nav-bg: rgba(239, 236, 230, 0.92);
+  --bar-partner: #6E4B4B;
+  --bar-counsel: #9B7B52;
+  --bar-associate: #A98E8B;
+}
+
+/* Theme 3: Chambers Night (Soft Slate-Pine Dark & Champagne Brass) */
+[data-theme="chambers-night"] {
+  --bg: #1B1E1D;
+  --bg-subtle: #222725;
+  --surface: #242927;
+  --surface-tint: #2B312F;
+  --fg: #EFECE6;
+  --fg-muted: #BEB8AE;
+  --fg-soft: #8F897F;
+  --border: rgba(239, 236, 230, 0.12);
+  --border-strong: rgba(239, 236, 230, 0.24);
+  --accent: #C8A878;
+  --accent-hover: #D6B98D;
+  --accent-soft: rgba(200, 168, 120, 0.14);
+  --accent-fg: #1A1C1B;
+  --brass: #C8A878;
+  --brass-soft: rgba(200, 168, 120, 0.16);
+  --shadow-soft: 0 18px 42px rgba(0, 0, 0, 0.32);
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.24);
+  --veil-bg: #161918;
+  --nav-bg: rgba(27, 30, 29, 0.9);
+  --bar-partner: #C8A878;
+  --bar-counsel: #7DA098;
+  --bar-associate: #5B736E;
+}
